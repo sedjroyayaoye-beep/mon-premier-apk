@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Mon Premier APK",
+    "slug": "mon-premier-apk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.yayaoye.monpremierapk",
+      "versionCode": 1
+    }
+  }
+}
